@@ -32,6 +32,9 @@ dev = [
     "ruff>=0.17.1",
     "syriantaxes",
 ]
+docs = [
+    "mkdocs-material>=9.7",
+]
 
 [tool.uv.sources]
 syriantaxes = { workspace = true }
