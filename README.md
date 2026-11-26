@@ -1,5 +1,7 @@
 # Syriantaxes
 
+**Documentation: <https://aaltatan.github.io/syriantaxes/>**
+
 A Python package for calculating taxes and compensations for Syrian salaries based on Syrian tax laws.
 
 - Progressive salary tax, with social security deducted first
