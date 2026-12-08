@@ -1,5 +1,7 @@
 # Syriantaxes
 
+![syriantaxes banner](https://raw.githubusercontent.com/aaltatan/syriantaxes/main/.github/social-preview.png)
+
 **Documentation: <https://aaltatan.github.io/syriantaxes/>**
 
 A Python package for calculating taxes and compensations for Syrian salaries based on Syrian tax laws.
