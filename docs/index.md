@@ -1,3 +1,8 @@
+---
+title: Syrian salary income tax calculator in Python
+description: Calculate Syrian salary income tax, compensation tax and social security in Python, including the reverse problem: gross salary from a target net.
+---
+
 # syriantaxes
 
 **Taxes and compensations for Syrian salaries, as plain functions of one set of rules.**
